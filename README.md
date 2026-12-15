@@ -5,6 +5,7 @@ A working prototype by NirnayAI Solutions Private Limited, for the India Water P
 
 - The tool: https://nirnay-ai.github.io/tanker-water-planner/
 - What a resident gets (a sample page): https://nirnay-ai.github.io/tanker-water-planner/residents/
+- Demo film: https://nirnay-ai.github.io/tanker-water-planner/film/
 
 The tool is one file and runs offline in any browser. It is shown on the Delhi Jal Board's public Summer Action Plan
 2026 (the May 2026 edition), read by us. It is not a page of the Delhi Jal Board, and no city uses it yet. The

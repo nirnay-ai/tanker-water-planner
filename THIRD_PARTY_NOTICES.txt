@@ -5,14 +5,14 @@ The tool page, the sample residents' page, the demo film and the other pages her
 The parts listed below are not ours. They keep their own terms, whose notices and texts follow.
 
 
-1. Map data (the tool page): the positions of places, the locality names, and the lines of the map
+1. Map data (the tool page, the film): the positions of places, the locality names, and the lines of the map
    (the outline of Delhi, its districts, the Yamuna, main roads)
 
 © OpenStreetMap contributors. OpenStreetMap data is available under the Open Database License (ODbL) 1.0:
 https://www.openstreetmap.org/copyright
 
 
-2. The tanker plan (the tool page, the sample residents' page)
+2. The tanker plan (the tool page, the sample residents' page, the film)
 
 Delhi Jal Board, Summer Action Plan 2026, constituency plans (May 2026 edition), a public plan:
 https://delhijalboard.delhi.gov.in/jalboard/summer-action-plan-2026 (read on 23 November 2026).

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tanker Water Planner: demo film</title>
+<meta name="description" content="A short demo film of the Tanker Water Planner, a working prototype by NirnayAI for problem statement WG-04 of the India Water Pitch-Pilot-Scale Start-up Challenge (AMRUT 2.0).">
+<style>
+:root { --bg: #f2f4f6; --ink: #10243a; --muted: #566579; --line: #d5dce3; --band: #041530; --band-ink: #ffffff; --band-muted: #aebbc9;
+  --gold: #f6c453; --gold-ink: #0c1218; --ring: #9a6b00; color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0e1319; --ink: #eef1f4; --muted: #a3adb8; --line: #2b3541; --band: #030d1e; --ring: #f6c453; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif; }
+.wrap { max-width: 1040px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+header { background: var(--band); color: var(--band-ink); padding: 44px 0 40px; }
+header p { margin: 0; color: var(--band-muted); }
+header .who { font-weight: 650; letter-spacing: .01em; color: var(--band-ink); }
+h1 { margin: 14px 0 14px; font-size: clamp(30px, 5.2vw, 52px); line-height: 1.06; letter-spacing: -.02em; font-weight: 750; max-width: 20ch; text-wrap: balance; }
+header .lede { max-width: 62ch; font-size: 18px; }
+main { padding: 28px 0 44px; }
+main p { max-width: 72ch; color: var(--muted); }
+.acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 9px 20px 9px 16px; border-radius: 999px; font-weight: 700; font-size: 16px; text-decoration: none; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.btn:focus-visible { outline: 3px solid var(--ring); outline-offset: 3px; }
+.btn i { display: block; width: 18px; height: 15px; border: 2px solid currentColor; border-top-width: 6px; border-radius: 3px; }
+.btn.plain { padding-left: 20px; }
+footer { padding: 4px 0 48px; color: var(--muted); font-size: 15px; }
+footer p { margin: 0 0 8px; max-width: 80ch; }
+video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><p class="who">NirnayAI</p><h1>Tanker Water Planner: the demo film</h1><p class="lede">India Water Pitch-Pilot-Scale Start-up Challenge (AMRUT 2.0), problem statement WG-04. About 2½ minutes.</p></div></header>
+<main><div class="wrap"><video controls preload="metadata" playsinline poster="poster.jpg" src="Tanker_Water_Planner_demo.mp4"></video>
+<p>The film walks through the prototype's own screens, with an English voice and English captions. The tankers, the filling centres and the colony names are from the Delhi Jal Board's public Summer Action Plan 2026. The shutdowns are samples made by us, and the film says so. The WhatsApp step shown in the film is planned for a pilot; it is not built yet. No city uses the tool yet.</p>
+<div class="acts"><a class="btn" href="../"><i></i>Open the tool</a><a class="btn plain" href="../residents/">See what a resident gets</a></div></div></main>
+<footer><div class="wrap"><p>Data credits: Delhi Jal Board, Summer Action Plan 2026, a public plan, read by us. Map data © OpenStreetMap contributors, under the Open Database License (ODbL). These pages are not pages of the Delhi Jal Board.</p><p>© 2026 NirnayAI Solutions Private Limited.</p></div></footer>
+</body>
+</html>
